@@ -40,42 +40,47 @@ Nothingのプロダクト群は、単なるガジェットの集合ではなく�
   * **ホーム画面＆デジタルウェルビーイング**: 壁紙連動カラー、ティントアイコン、透明ウィジェット、写真からステッカーを作る `Collector`、スマホを置いた瞬間からオフライン時間を計測する `Away Time`、ホーム直結の `Glyph Timer` を搭載。
   * **Essential AI エコシステム**: 物理 `Essential Key` や `Ear (3)` の `Super Mic` と連携する **Essential Space**（自動分類 `Smart Collections`、**MCP (Model Context Protocol)** 対応による外部AIツールとの安全な情報連携、100言語超のリアルタイム文字起こし `Essential Voice`、自然言語からホーム画面ミニアプリを生成するノーコード機能 `Essential Apps Builder`）。
 
-## 2. 現行ストア＆製品サイトマップ 全30製品マスターインデックス
+## 2. 現行ストア＆製品サイトマップ 現行ラインナップ（AUTO-SYNC）
 
-`https://jp.nothing.tech/sitemap/products/1.xml` に登録されている全30製品の横断一覧です（2026年12月23日時点。うち27製品が `/collections/shop-all` に表示、末尾の `※` 付き3製品が在庫切れのためサイトマップのみに存在する公式製品ページです）。
+`https://jp.nothing.tech/sitemap/products/1.xml` に登録されている全現行製品の横断一覧です。本セクションのテーブルは `scripts/sync_nothing.py` により `DESIGN.md` と同一の正規化スナップショットから決定論的に自動更新されます（末尾の `※` は在庫切れ等で `/collections/shop-all` に非掲載・サイトマップのみ掲載の公式製品ページ）。
+※ 第3章以降の詳細スペック解説および第9章のアーカイブは手動キュレーション領域です。
 
-| ID | 製品名（公式表記） | ブランド | カテゴリ | ストア状態 | 通常価格（税込） | セール価格（税込） | 公式製品URL |
-| :--- | :--- | :--- | :--- | :--- | ---: | ---: | :--- |
-| **P-01** | Phone (4a) Pro | Nothing | スマートフォン | 現行販売中 | ¥79,800 | 対象外 | [phone-4a-pro](https://jp.nothing.tech/products/phone-4a-pro) |
-| **P-02** | Phone (4a) | Nothing | スマートフォン | 現行販売中 | ¥58,800〜 | 対象外 | [phone-4a](https://jp.nothing.tech/products/phone-4a) |
-| **P-03** | Phone (4b) | Nothing | スマートフォン | 現行販売中 | ¥59,800 | 対象外 | [phone-4b](https://jp.nothing.tech/products/phone-4b) |
-| **P-04** | Phone (3) | Nothing | スマートフォン | ホリデーセール中 | ¥124,800〜 | **¥99,800〜** | [phone-3](https://jp.nothing.tech/products/phone-3) |
-| **P-05** | Phone (3a) Lite | Nothing | スマートフォン | 現行販売中 | ¥42,800 | 対象外 | [phone-3a-lite](https://jp.nothing.tech/products/phone-3a-lite) |
-| **P-06** | Phone (3a) | Nothing | スマートフォン | セール対象・在庫切れ | ¥47,800〜 | **¥39,800〜** | [phone-3a](https://jp.nothing.tech/products/phone-3a) |
-| **P-07** | Phone (2a) | Nothing | スマートフォン | 現行販売中 | ¥55,800〜 | 対象外 | [phone-2a](https://jp.nothing.tech/products/phone-2a) |
-| **H-01** | Headphone (1) Pro | Nothing | ヘッドホン | 現行販売中 | ¥64,800 | 対象外 | [headphone-1-pro](https://jp.nothing.tech/products/headphone-1-pro) |
-| **H-02** | Headphone (1) | Nothing | ヘッドホン | 現行販売中 | ¥39,800 | 対象外 | [headphone-1](https://jp.nothing.tech/products/headphone-1) |
-| **H-03** | Headphone (a) | Nothing | ヘッドホン | ホリデーセール中 | ¥27,800 | **¥19,800** | [headphone-a](https://jp.nothing.tech/products/headphone-a) |
-| **H-04** | CMF Headphone Pro | CMF by Nothing | ヘッドホン | 現行販売中 | ¥15,800 | 対象外 | [cmf-headphone-pro](https://jp.nothing.tech/products/cmf-headphone-pro) |
-| **E-01** | Ear (3) | Nothing | 完全ワイヤレス | 現行販売中 | ¥25,800 | 対象外 | [ear-3](https://jp.nothing.tech/products/ear-3) |
-| **E-02** | Ear (3a) | Nothing | 完全ワイヤレス | ホリデーセール中 | ¥15,800 | **¥13,800** | [ear-3a](https://jp.nothing.tech/products/ear-3a) |
-| **E-03** | Ear | Nothing | 完全ワイヤレス | 現行販売中 | ¥19,800 | 対象外 | [ear](https://jp.nothing.tech/products/ear) |
-| **E-04** | Ear (a) | Nothing | 完全ワイヤレス | ホリデーセール中 | ¥12,800 | **¥7,980** | [ear-a](https://jp.nothing.tech/products/ear-a) |
-| **E-05** | Ear (open) | Nothing | オープンイヤー | 現行販売中 | ¥19,800 | 対象外 | [ear-open](https://jp.nothing.tech/products/ear-open) |
-| **E-06** | CMF Clip Pro | CMF by Nothing | クリップ型オープンイヤー | 現行販売中 | ¥12,800 | 対象外 | [cmf-clip-pro](https://jp.nothing.tech/products/cmf-clip-pro) |
-| **E-07** | CMF Buds Pro 2 | CMF by Nothing | 完全ワイヤレス | ホリデーセール中 | ¥9,800 | **¥7,800** | [cmf-buds-pro-2](https://jp.nothing.tech/products/cmf-buds-pro-2) |
-| **E-08** | CMF Buds 2 | CMF by Nothing | 完全ワイヤレス | 現行販売中 | ¥7,800 | 対象外 | [cmf-buds-2](https://jp.nothing.tech/products/cmf-buds-2) |
-| **E-09** | CMF Buds 2a | CMF by Nothing | 完全ワイヤレス | 現行販売中 | ¥6,000 | 対象外 | [cmf-buds-2a](https://jp.nothing.tech/products/cmf-buds-2a) |
-| **S-01** | CMF Speaker M | CMF by Nothing | ポータブルスピーカー | ホリデーセール中 | ¥17,800 | **¥15,800** | [cmf-speaker-m](https://jp.nothing.tech/products/cmf-speaker-m) |
-| **S-02** | CMF Speaker S | CMF by Nothing | ポータブルスピーカー | ホリデーセール中 | ¥9,800 | **¥8,800** | [cmf-speaker-s](https://jp.nothing.tech/products/cmf-speaker-s) |
-| **W-01** | CMF Watch 3 Pro | CMF by Nothing | スマートウォッチ | ホリデーセール中 | ¥13,800 | **¥9,980** | [cmf-watch-3-pro](https://jp.nothing.tech/products/cmf-watch-3-pro) |
-| **A-01** | CMF Headphone Pro Ear Cushions | CMF by Nothing | 交換用パーツ | 現行販売中 | ¥3,580 | 対象外 | [cmf-headphone-pro-ear-cushions](https://jp.nothing.tech/products/cmf-headphone-pro-ear-cushions) |
-| **A-02** | CMF Phone 1 ケース | CMF by Nothing | モジュラーケース | 現行販売中 | ¥4,980 | 対象外 | [cmf-phone-1-case](https://jp.nothing.tech/products/cmf-phone-1-case) |
-| **A-03** | CMF Phone 1 カードホルダー | CMF by Nothing | モジュラーアクセサリー | 現行販売中 | ¥2,980 | 対象外 | [cmf-phone-1-card-holder](https://jp.nothing.tech/products/cmf-phone-1-card-holder) |
-| **A-04** | Phone (2) ガラスフィルム ※ | Nothing | 画面保護フィルム | 在庫切れ（サイトマップのみ） | ¥2,980 | 対象外 | [phone-2-screen-protector](https://jp.nothing.tech/products/phone-2-screen-protector) |
-| **L-01** | ヘビーオンス パーカー | Nothing | アパレル | 現行販売中 | ¥15,800 | 対象外 | [nothing-hoodie](https://jp.nothing.tech/products/nothing-hoodie) |
-| **L-02** | キャップ ※ | Nothing | アパレル | 在庫切れ（サイトマップのみ） | ¥6,000 | 対象外 | [nothing-cap](https://jp.nothing.tech/products/nothing-cap) |
-| **L-03** | ラボコート ※ | Nothing | アパレル | 在庫切れ（サイトマップのみ） | ¥29,800 | 対象外 | [nothing-labcoat](https://jp.nothing.tech/products/nothing-labcoat) |
+<!-- AUTO-SYNC:START -->
+* **最終自動同期 (JST)**: `2026-12-25 17:59 JST` / サイトマップ **30製品**（`shop-all`: 27件、`sale`: 9件）/ 公式サポート登録 **32機種**
+
+| 製品名（公式表記） | ブランド | ストア状態 | 現在価格（税込） | 在庫 | セール | 公式製品URL |
+| :--- | :--- | :--- | ---: | :--- | :--- | :--- |
+| `CMF Buds 2` | CMF by Nothing | 在庫切れ | ¥7,800 | OutOfStock | - | [cmf-buds-2](https://jp.nothing.tech/products/cmf-buds-2) |
+| `CMF Buds 2a` | CMF by Nothing | 在庫切れ | ¥6,000 | OutOfStock | - | [cmf-buds-2a](https://jp.nothing.tech/products/cmf-buds-2a) |
+| `CMF Buds Pro 2` | CMF by Nothing | セール中 | ¥7,800 | InStock | Sale | [cmf-buds-pro-2](https://jp.nothing.tech/products/cmf-buds-pro-2) |
+| `CMF Clip Pro` | CMF by Nothing | 現行販売中 | ¥12,800 | InStock | - | [cmf-clip-pro](https://jp.nothing.tech/products/cmf-clip-pro) |
+| `CMF Headphone Pro` | CMF by Nothing | 現行販売中 | ¥15,800 | InStock | - | [cmf-headphone-pro](https://jp.nothing.tech/products/cmf-headphone-pro) |
+| `CMF Headphone Pro Ear Cushions` | CMF by Nothing | 現行販売中 | ¥3,580 | InStock | - | [cmf-headphone-pro-ear-cushions](https://jp.nothing.tech/products/cmf-headphone-pro-ear-cushions) |
+| `CMF Phone 1 カードホルダー` | CMF by Nothing | 現行販売中 | ¥2,980 | InStock | - | [cmf-phone-1-card-holder](https://jp.nothing.tech/products/cmf-phone-1-card-holder) |
+| `CMF Phone 1 ケース` | CMF by Nothing | 現行販売中 | ¥4,980 | InStock | - | [cmf-phone-1-case](https://jp.nothing.tech/products/cmf-phone-1-case) |
+| `CMF Speaker M` | CMF by Nothing | セール中 | ¥15,800 | InStock | Sale | [cmf-speaker-m](https://jp.nothing.tech/products/cmf-speaker-m) |
+| `CMF Speaker S` | CMF by Nothing | セール中 | ¥8,800 | InStock | Sale | [cmf-speaker-s](https://jp.nothing.tech/products/cmf-speaker-s) |
+| `CMF Watch 3 Pro` | CMF by Nothing | セール対象・在庫切れ | ¥9,980 | OutOfStock | Sale | [cmf-watch-3-pro](https://jp.nothing.tech/products/cmf-watch-3-pro) |
+| `Ear` | Nothing | 現行販売中 | ¥19,800 | InStock | - | [ear](https://jp.nothing.tech/products/ear) |
+| `Ear (3)` | Nothing | 現行販売中 | ¥25,800 | InStock | - | [ear-3](https://jp.nothing.tech/products/ear-3) |
+| `Ear (3a)` | Nothing | セール中 | ¥13,800 | InStock | Sale | [ear-3a](https://jp.nothing.tech/products/ear-3a) |
+| `Ear (a)` | Nothing | セール中 | ¥7,980 | InStock | Sale | [ear-a](https://jp.nothing.tech/products/ear-a) |
+| `Ear (Open)` | Nothing | 現行販売中 | ¥19,800 | InStock | - | [ear-open](https://jp.nothing.tech/products/ear-open) |
+| `Headphone (1)` | Nothing | 現行販売中 | ¥39,800 | InStock | - | [headphone-1](https://jp.nothing.tech/products/headphone-1) |
+| `Headphone (1) Pro` | Nothing | 現行販売中 | ¥64,800 | InStock | - | [headphone-1-pro](https://jp.nothing.tech/products/headphone-1-pro) |
+| `Headphone (a)` | Nothing | セール中 | ¥19,800 | InStock | Sale | [headphone-a](https://jp.nothing.tech/products/headphone-a) |
+| `キャップ` ※ | Nothing | 在庫切れ（サイトマップのみ） | ¥6,000 | OutOfStock | - | [nothing-cap](https://jp.nothing.tech/products/nothing-cap) |
+| `ヘビーオンス パーカー` | Nothing | 現行販売中 | ¥15,800 | InStock | - | [nothing-hoodie](https://jp.nothing.tech/products/nothing-hoodie) |
+| `ラボコート` ※ | Nothing | 在庫切れ（サイトマップのみ） | ¥29,800 | OutOfStock | - | [nothing-labcoat](https://jp.nothing.tech/products/nothing-labcoat) |
+| `Phone (2) ガラスフィルム` ※ | Nothing | 在庫切れ（サイトマップのみ） | ¥2,980 | OutOfStock | - | [phone-2-screen-protector](https://jp.nothing.tech/products/phone-2-screen-protector) |
+| `Phone (2a)` | Nothing | 現行販売中 | ¥55,800 | InStock | - | [phone-2a](https://jp.nothing.tech/products/phone-2a) |
+| `Phone (3)` | Nothing | セール中 | ¥99,800 | InStock | Sale | [phone-3](https://jp.nothing.tech/products/phone-3) |
+| `Phone (3a)` | Nothing | セール対象・在庫切れ | ¥39,800 | OutOfStock | Sale | [phone-3a](https://jp.nothing.tech/products/phone-3a) |
+| `Phone (3a) Lite` | Nothing | 現行販売中 | ¥42,800 | InStock | - | [phone-3a-lite](https://jp.nothing.tech/products/phone-3a-lite) |
+| `Phone (4a)` | Nothing | 現行販売中 | ¥58,800 | InStock | - | [phone-4a](https://jp.nothing.tech/products/phone-4a) |
+| `Phone (4a) Pro` | Nothing | 現行販売中 | ¥79,800 | InStock | - | [phone-4a-pro](https://jp.nothing.tech/products/phone-4a-pro) |
+| `Phone (4b)` | Nothing | 現行販売中 | ¥59,800 | InStock | - | [phone-4b](https://jp.nothing.tech/products/phone-4b) |
+<!-- AUTO-SYNC:END -->
 
 ## 3. スマートフォン図鑑（現行ストア掲載 全7機種）
 

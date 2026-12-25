@@ -1,3 +1,99 @@
-# Nothing Japan Daily Sync Diff (2026-12-25 15:31 JST)
+# Nothing Japan Daily Sync Diff (2026-12-25 17:59 JST)
 
-- 初回スナップショット生成: サイトマップ **30製品** / サポート登録 **26機種** / OS `Nothing OS 5.0`
+- **サポート新規登録（新機種/外部チャネル）**: `CMF Buds 2`
+- **サポート新規登録（新機種/外部チャネル）**: `Nothing Phone (2)`
+- **サポート新規登録（新機種/外部チャネル）**: `Nothing Phone (2a)`
+- **サポート新規登録（新機種/外部チャネル）**: `Nothing Phone (3)`
+- **サポート新規登録（新機種/外部チャネル）**: `Nothing Phone (3a)`
+- **サポート新規登録（新機種/外部チャネル）**: `Nothing Phone (3a) Lite`
+- **Nothing OS 更新検知**: `Nothing OS 5.0` (f63b22aa18f2d5db) → `Nothing OS 5.0` (849af933d988a200)
+- **名称正規化/変更**: `cmf-buds-2` → `CMF Buds 2` (`cmf-buds-2`)
+- **価格変更**: `CMF Buds 2`: N/A → ¥7,800
+- **在庫変動**: `CMF Buds 2`: Unknown → OutOfStock
+- **名称正規化/変更**: `cmf-buds-2a` → `CMF Buds 2a` (`cmf-buds-2a`)
+- **価格変更**: `CMF Buds 2a`: N/A → ¥6,000
+- **在庫変動**: `CMF Buds 2a`: Unknown → OutOfStock
+- **名称正規化/変更**: `cmf-buds-pro-2` → `CMF Buds Pro 2` (`cmf-buds-pro-2`)
+- **価格変更**: `CMF Buds Pro 2`: N/A → ¥7,800
+- **在庫変動**: `CMF Buds Pro 2`: Unknown → InStock
+- **名称正規化/変更**: `cmf-clip-pro` → `CMF Clip Pro` (`cmf-clip-pro`)
+- **価格変更**: `CMF Clip Pro`: N/A → ¥12,800
+- **在庫変動**: `CMF Clip Pro`: Unknown → InStock
+- **名称正規化/変更**: `cmf-headphone-pro` → `CMF Headphone Pro` (`cmf-headphone-pro`)
+- **価格変更**: `CMF Headphone Pro`: N/A → ¥15,800
+- **在庫変動**: `CMF Headphone Pro`: Unknown → InStock
+- **名称正規化/変更**: `cmf-headphone-pro-ear-cushions` → `CMF Headphone Pro Ear Cushions` (`cmf-headphone-pro-ear-cushions`)
+- **価格変更**: `CMF Headphone Pro Ear Cushions`: N/A → ¥3,580
+- **在庫変動**: `CMF Headphone Pro Ear Cushions`: Unknown → InStock
+- **名称正規化/変更**: `cmf-phone-1-card-holder` → `CMF Phone 1 カードホルダー` (`cmf-phone-1-card-holder`)
+- **価格変更**: `CMF Phone 1 カードホルダー`: N/A → ¥2,980
+- **在庫変動**: `CMF Phone 1 カードホルダー`: Unknown → InStock
+- **名称正規化/変更**: `cmf-phone-1-case` → `CMF Phone 1 ケース` (`cmf-phone-1-case`)
+- **価格変更**: `CMF Phone 1 ケース`: N/A → ¥4,980
+- **在庫変動**: `CMF Phone 1 ケース`: Unknown → InStock
+- **名称正規化/変更**: `cmf-speaker-m` → `CMF Speaker M` (`cmf-speaker-m`)
+- **価格変更**: `CMF Speaker M`: N/A → ¥15,800
+- **在庫変動**: `CMF Speaker M`: Unknown → InStock
+- **名称正規化/変更**: `cmf-speaker-s` → `CMF Speaker S` (`cmf-speaker-s`)
+- **価格変更**: `CMF Speaker S`: N/A → ¥8,800
+- **在庫変動**: `CMF Speaker S`: Unknown → InStock
+- **名称正規化/変更**: `cmf-watch-3-pro` → `CMF Watch 3 Pro` (`cmf-watch-3-pro`)
+- **価格変更**: `CMF Watch 3 Pro`: N/A → ¥9,980
+- **在庫変動**: `CMF Watch 3 Pro`: Unknown → OutOfStock
+- **名称正規化/変更**: `ear` → `Ear` (`ear`)
+- **価格変更**: `Ear`: N/A → ¥19,800
+- **在庫変動**: `Ear`: Unknown → InStock
+- **名称正規化/変更**: `ear-3` → `Ear (3)` (`ear-3`)
+- **価格変更**: `Ear (3)`: N/A → ¥25,800
+- **在庫変動**: `Ear (3)`: Unknown → InStock
+- **名称正規化/変更**: `ear-3a` → `Ear (3a)` (`ear-3a`)
+- **価格変更**: `Ear (3a)`: N/A → ¥13,800
+- **在庫変動**: `Ear (3a)`: Unknown → InStock
+- **名称正規化/変更**: `ear-a` → `Ear (a)` (`ear-a`)
+- **価格変更**: `Ear (a)`: N/A → ¥7,980
+- **在庫変動**: `Ear (a)`: Unknown → InStock
+- **名称正規化/変更**: `ear-open` → `Ear (Open)` (`ear-open`)
+- **価格変更**: `Ear (Open)`: N/A → ¥19,800
+- **在庫変動**: `Ear (Open)`: Unknown → InStock
+- **名称正規化/変更**: `headphone-1` → `Headphone (1)` (`headphone-1`)
+- **価格変更**: `Headphone (1)`: N/A → ¥39,800
+- **在庫変動**: `Headphone (1)`: Unknown → InStock
+- **名称正規化/変更**: `headphone-1-pro` → `Headphone (1) Pro` (`headphone-1-pro`)
+- **価格変更**: `Headphone (1) Pro`: N/A → ¥64,800
+- **在庫変動**: `Headphone (1) Pro`: Unknown → InStock
+- **名称正規化/変更**: `headphone-a` → `Headphone (a)` (`headphone-a`)
+- **価格変更**: `Headphone (a)`: N/A → ¥19,800
+- **在庫変動**: `Headphone (a)`: Unknown → InStock
+- **名称正規化/変更**: `nothing-cap` → `キャップ` (`nothing-cap`)
+- **価格変更**: `キャップ`: N/A → ¥6,000
+- **在庫変動**: `キャップ`: Unknown → OutOfStock
+- **名称正規化/変更**: `nothing-hoodie` → `ヘビーオンス パーカー` (`nothing-hoodie`)
+- **価格変更**: `ヘビーオンス パーカー`: N/A → ¥15,800
+- **在庫変動**: `ヘビーオンス パーカー`: Unknown → InStock
+- **名称正規化/変更**: `nothing-labcoat` → `ラボコート` (`nothing-labcoat`)
+- **価格変更**: `ラボコート`: N/A → ¥29,800
+- **在庫変動**: `ラボコート`: Unknown → OutOfStock
+- **名称正規化/変更**: `phone-2-screen-protector` → `Phone (2) ガラスフィルム` (`phone-2-screen-protector`)
+- **価格変更**: `Phone (2) ガラスフィルム`: N/A → ¥2,980
+- **在庫変動**: `Phone (2) ガラスフィルム`: Unknown → OutOfStock
+- **名称正規化/変更**: `phone-2a` → `Phone (2a)` (`phone-2a`)
+- **価格変更**: `Phone (2a)`: N/A → ¥55,800
+- **在庫変動**: `Phone (2a)`: Unknown → InStock
+- **名称正規化/変更**: `phone-3` → `Phone (3)` (`phone-3`)
+- **価格変更**: `Phone (3)`: N/A → ¥99,800
+- **在庫変動**: `Phone (3)`: Unknown → InStock
+- **名称正規化/変更**: `phone-3a` → `Phone (3a)` (`phone-3a`)
+- **価格変更**: `Phone (3a)`: N/A → ¥39,800
+- **在庫変動**: `Phone (3a)`: Unknown → OutOfStock
+- **名称正規化/変更**: `phone-3a-lite` → `Phone (3a) Lite` (`phone-3a-lite`)
+- **価格変更**: `Phone (3a) Lite`: N/A → ¥42,800
+- **在庫変動**: `Phone (3a) Lite`: Unknown → InStock
+- **名称正規化/変更**: `phone-4a` → `Phone (4a)` (`phone-4a`)
+- **価格変更**: `Phone (4a)`: N/A → ¥58,800
+- **在庫変動**: `Phone (4a)`: Unknown → InStock
+- **名称正規化/変更**: `phone-4a-pro` → `Phone (4a) Pro` (`phone-4a-pro`)
+- **価格変更**: `Phone (4a) Pro`: N/A → ¥79,800
+- **在庫変動**: `Phone (4a) Pro`: Unknown → InStock
+- **名称正規化/変更**: `phone-4b` → `Phone (4b)` (`phone-4b`)
+- **価格変更**: `Phone (4b)`: N/A → ¥59,800
+- **在庫変動**: `Phone (4b)`: Unknown → InStock

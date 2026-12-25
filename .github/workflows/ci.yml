@@ -1,0 +1,52 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Run unit tests (stdlib only)
+        run: python3 -m unittest discover -s tests -v
+
+      - name: Install PyYAML for frontmatter validation
+        run: python3 -m pip install --quiet PyYAML
+
+      - name: Validate DESIGN.md, SKILL.md, and CATALOG.md structure
+        run: |
+          python3 - <<'PY'
+          import re, sys, yaml
+          from pathlib import Path
+
+          def check_frontmatter(path: Path, required_keys: list[str]) -> dict:
+              text = path.read_text(encoding="utf-8")
+              m = re.match(r"^---\n(.*?)\n---\s*(?:\n|$)", text, flags=re.S)
+              assert m, f"{path}: missing YAML frontmatter"
+              data = yaml.safe_load(m.group(1))
+              assert isinstance(data, dict), f"{path}: frontmatter must be a mapping"
+              for k in required_keys:
+                  assert k in data, f"{path}: missing required key '{k}'"
+              print(f"OK frontmatter: {path} (keys={list(data.keys())})")
+              return data
+
+          check_frontmatter(Path("DESIGN.md"), ["name", "version", "brand", "license", "spec", "tokens"])
+          skill_fm = check_frontmatter(Path("SKILL.md"), ["name", "description", "license"])
+          assert "/home/" not in Path("SKILL.md").read_text(encoding="utf-8"), "SKILL.md must not contain local /home/ paths"
+
+          for doc in ("DESIGN.md", "CATALOG.md"):
+              text = Path(doc).read_text(encoding="utf-8")
+              assert text.count("<!-- AUTO-SYNC:START -->") == 1, f"{doc}: missing AUTO-SYNC:START"
+              assert text.count("<!-- AUTO-SYNC:END -->") == 1, f"{doc}: missing AUTO-SYNC:END"
+              assert text.index("<!-- AUTO-SYNC:START -->") < text.index("<!-- AUTO-SYNC:END -->")
+              print(f"OK AUTO-SYNC markers: {doc}")
+          PY

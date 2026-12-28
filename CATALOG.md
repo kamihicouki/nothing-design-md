@@ -46,7 +46,7 @@ Nothingのプロダクト群は、単なるガジェットの集合ではなく�
 ※ 第3章以降の詳細スペック解説および第9章のアーカイブは手動キュレーション領域です。
 
 <!-- AUTO-SYNC:START -->
-* **最終自動同期 (JST)**: `2026-12-25 17:59 JST` / サイトマップ **30製品**（`shop-all`: 27件、`sale`: 9件）/ 公式サポート登録 **32機種**
+* **最終自動同期 (JST)**: `2026-12-28 09:00 JST` / サイトマップ **30製品**（`shop-all`: 27件、`sale`: 9件）/ 公式サポート登録 **32機種**
 
 | 製品名（公式表記） | ブランド | ストア状態 | 現在価格（税込） | 在庫 | セール | 公式製品URL |
 | :--- | :--- | :--- | ---: | :--- | :--- | :--- |
@@ -64,7 +64,7 @@ Nothingのプロダクト群は、単なるガジェットの集合ではなく�
 | `Ear` | Nothing | 現行販売中 | ¥19,800 | InStock | - | [ear](https://jp.nothing.tech/products/ear) |
 | `Ear (3)` | Nothing | 現行販売中 | ¥25,800 | InStock | - | [ear-3](https://jp.nothing.tech/products/ear-3) |
 | `Ear (3a)` | Nothing | セール中 | ¥13,800 | InStock | Sale | [ear-3a](https://jp.nothing.tech/products/ear-3a) |
-| `Ear (a)` | Nothing | セール中 | ¥7,980 | InStock | Sale | [ear-a](https://jp.nothing.tech/products/ear-a) |
+| `Ear (a)` | Nothing | セール対象・在庫切れ | ¥7,980 | OutOfStock | Sale | [ear-a](https://jp.nothing.tech/products/ear-a) |
 | `Ear (Open)` | Nothing | 現行販売中 | ¥19,800 | InStock | - | [ear-open](https://jp.nothing.tech/products/ear-open) |
 | `Headphone (1)` | Nothing | 現行販売中 | ¥39,800 | InStock | - | [headphone-1](https://jp.nothing.tech/products/headphone-1) |
 | `Headphone (1) Pro` | Nothing | 現行販売中 | ¥64,800 | InStock | - | [headphone-1-pro](https://jp.nothing.tech/products/headphone-1-pro) |

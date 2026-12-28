@@ -1,6 +1,6 @@
 ---
 name: nothing-cmf-design-system
-version: 2026.12.25
+version: 2026.12.28
 brand: Nothing Technology / CMF by Nothing
 source: https://jp.nothing.tech/
 license: MIT
@@ -247,7 +247,7 @@ When instructing an AI coding agent to build a Nothing-styled interface, referen
 <!-- AUTO-SYNC:START -->
 ## 10. Live Synced Brand & Lineup Snapshot (`jp.nothing.tech`)
 
-* **Last Verified Sync (JST)**: `2026-12-25 17:59 JST`
+* **Last Verified Sync (JST)**: `2026-12-28 09:00 JST`
 * **Active Sitemap Products**: **30** (`shop-all`: 27, `sale`: 9)
 * **Official Support Guide Models**: **32**
 * **Current OS Page**: `Nothing OS 5.0`
@@ -268,7 +268,7 @@ When instructing an AI coding agent to build a Nothing-styled interface, referen
 | `Ear` | Nothing | ¥19,800 | InStock | shop-all | - | [ear](https://jp.nothing.tech/products/ear) |
 | `Ear (3)` | Nothing | ¥25,800 | InStock | shop-all | - | [ear-3](https://jp.nothing.tech/products/ear-3) |
 | `Ear (3a)` | Nothing | ¥13,800 | InStock | shop-all | Sale | [ear-3a](https://jp.nothing.tech/products/ear-3a) |
-| `Ear (a)` | Nothing | ¥7,980 | InStock | shop-all | Sale | [ear-a](https://jp.nothing.tech/products/ear-a) |
+| `Ear (a)` | Nothing | ¥7,980 | OutOfStock | shop-all | Sale | [ear-a](https://jp.nothing.tech/products/ear-a) |
 | `Ear (Open)` | Nothing | ¥19,800 | InStock | shop-all | - | [ear-open](https://jp.nothing.tech/products/ear-open) |
 | `Headphone (1)` | Nothing | ¥39,800 | InStock | shop-all | - | [headphone-1](https://jp.nothing.tech/products/headphone-1) |
 | `Headphone (1) Pro` | Nothing | ¥64,800 | InStock | shop-all | - | [headphone-1-pro](https://jp.nothing.tech/products/headphone-1-pro) |

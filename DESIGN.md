@@ -1,6 +1,6 @@
 ---
 name: nothing-cmf-design-system
-version: 2026.12.30
+version: 2026.12.31
 brand: Nothing Technology / CMF by Nothing
 source: https://jp.nothing.tech/
 license: MIT
@@ -247,7 +247,7 @@ When instructing an AI coding agent to build a Nothing-styled interface, referen
 <!-- AUTO-SYNC:START -->
 ## 10. Live Synced Brand & Lineup Snapshot (`jp.nothing.tech`)
 
-* **Last Verified Sync (JST)**: `2026-12-30 09:00 JST`
+* **Last Verified Sync (JST)**: `2026-12-31 09:01 JST`
 * **Active Sitemap Products**: **30** (`shop-all`: 27, `sale`: 9)
 * **Official Support Guide Models**: **32**
 * **Current OS Page**: `Nothing OS 5.0`
@@ -264,7 +264,7 @@ When instructing an AI coding agent to build a Nothing-styled interface, referen
 | `CMF Phone 1 ケース` | CMF by Nothing | ¥4,980 | InStock | shop-all | - | [cmf-phone-1-case](https://jp.nothing.tech/products/cmf-phone-1-case) |
 | `CMF Speaker M` | CMF by Nothing | ¥15,800 | InStock | shop-all | Sale | [cmf-speaker-m](https://jp.nothing.tech/products/cmf-speaker-m) |
 | `CMF Speaker S` | CMF by Nothing | ¥8,800 | InStock | shop-all | Sale | [cmf-speaker-s](https://jp.nothing.tech/products/cmf-speaker-s) |
-| `CMF Watch 3 Pro` | CMF by Nothing | ¥9,980 | InStock | shop-all | Sale | [cmf-watch-3-pro](https://jp.nothing.tech/products/cmf-watch-3-pro) |
+| `CMF Watch 3 Pro` | CMF by Nothing | ¥9,980 | OutOfStock | shop-all | Sale | [cmf-watch-3-pro](https://jp.nothing.tech/products/cmf-watch-3-pro) |
 | `Ear` | Nothing | ¥19,800 | InStock | shop-all | - | [ear](https://jp.nothing.tech/products/ear) |
 | `Ear (3)` | Nothing | ¥25,800 | InStock | shop-all | - | [ear-3](https://jp.nothing.tech/products/ear-3) |
 | `Ear (3a)` | Nothing | ¥13,800 | InStock | shop-all | Sale | [ear-3a](https://jp.nothing.tech/products/ear-3a) |

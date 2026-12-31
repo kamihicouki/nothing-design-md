@@ -1,5 +1,5 @@
 {
-  "synced_at_jst": "2026-12-30 09:00 JST",
+  "synced_at_jst": "2026-12-31 09:01 JST",
   "source": "https://jp.nothing.tech",
   "counts": {
     "sitemap_products": 30,
@@ -221,9 +221,9 @@
       "http_status": 200,
       "name": "CMF Watch 3 Pro",
       "price_jpy": 9980,
-      "availability": "InStock",
-      "sku": "6974434225312",
-      "image": "https://cdn.shopify.com/s/files/1/0582/6242/1665/files/0000s_0045_CMF-Watch-3-Pro-dark-grey.png?v=1753694918",
+      "availability": "OutOfStock",
+      "sku": "6974434225701",
+      "image": "https://cdn.shopify.com/s/files/1/0582/6242/1665/files/20260911-113857.webp?v=1789126118",
       "description": "",
       "html_title": "CMF Watch 3 Pro | Nothing | JP",
       "in_shop_all": true,
